@@ -1,0 +1,56 @@
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+        //Задача 1
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(i);
+        }
+        //Задача 2
+        for (int i = 10; i >= 1; i--) {
+            System.out.println(i);
+        }
+        //Задача 3
+        for (int i = 0; i <= 17; i = i + 2) {
+            System.out.println(i);
+        }
+        //Задача 4
+        for (int i = 10; i >= -10; i--) {
+            System.out.println(i);
+        }
+        //Задача 5
+        for (int i = 1904; i <= 2094; i = i + 4) {
+            System.out.println(i);
+        }
+        //Задача 6
+        for (int i = 7; i <= 98; i = i + 7) {
+            System.out.println(i);
+        }
+        // Задание 7
+        for (int i = 1; i <= 512; i = i * 2) {
+            System.out.println(i);
+        }
+        // Задание 8
+        int s = 29000;
+        int t = 0;
+        for(int i = 1; i <= 12; i++) {
+            t = t + s;
+            System.out.println("Месяц " + i + ", Сумма накоплений равна " + t + " рублей");
+        }
+        // Задача 9
+        int sa = 29000;
+        int to = 0;
+        for (int i = 1; i <= 12; i++) {
+            to = to + to / 100;
+            to = to + sa;
+            System.out.println("Месяц " + i + ", сумма накоплений равна " + to + " рублей");
+
+        }
+        //Задача 10
+        for (int i = 1; i <= 10; i++) {
+            int r = i * 2;
+            System.out.println(r);
+        }
+
+    }
+}
