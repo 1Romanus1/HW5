@@ -20,7 +20,7 @@ public class Main {
         }
         //Задача N5
         for (int i = 1904; i <= 2094; i = i + 4) {
-            System.out.println(i);
+            System.out.println(i + " год является високосным");
         }
         //Задача N6
         for (int i = 7; i <= 98; i = i + 7) {
@@ -47,9 +47,10 @@ public class Main {
 
         }
         //Задача N10
+        int iI = 2;
         for (int i = 1; i <= 10; i++) {
-            int r = i * 2;
-            System.out.println(r);
+            int r = i * iI;
+            System.out.println(iI + " * " + i + " = " + r);
         }
 
     }
